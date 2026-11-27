@@ -6,7 +6,7 @@
 
 在 QQ 里发送 Minecraft 投影/结构文件并 **@机器人**，自动渲染真实材质的等距 3D 预览图，同时给出尺寸、方块数和所需材料清单。
 
-**当前版本：v1.0.0** · 支持 `.litematic` / `.schem` / `.schematic` / `.nbt` / Axiom `.bp`
+**当前版本：v1.0.1** · 支持 `.litematic` / `.schem` / `.schematic` / `.nbt` / Axiom `.bp`
 
 
 ## 环境要求
